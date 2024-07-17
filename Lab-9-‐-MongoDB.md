@@ -1,3 +1,5 @@
+Onward to Lab 9! This lab will walk you through setting up a MongoDB Atlas account, connecting to your cluster with a connection string and user authentication, and running some basic MongoDB queries on sample data provided to you by MongoDB Atlas. This lab has a couple of prerequisites listed below, and will require you to look some stuff up regarding query syntax and keywords.
+
 # Prerequisites
 - VS Code
 - MongoDB for VS Code Plugin
