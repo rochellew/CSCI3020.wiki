@@ -7,7 +7,7 @@ Onward to Lab 9! This lab will walk you through setting up a MongoDB Atlas accou
   - ```mongodb.mongodb-vscode```
 
 # MongoDB Atlas Account Creation
-You'll need to make a free account with MongoDB Atlas (found here) to create the data cluster we'll be using for the next couple of labs/projects. 
+You'll need to make a free account with MongoDB Atlas (found [here](https://www.mongodb.com/lp/cloud/atlas/try4?utm_source=google&utm_campaign=search_gs_pl_evergreen_atlas_core_retarget-brand_gic-null_amers-us-ca_ps-all_desktop_eng_lead&utm_term=mongodb%20atlas&utm_medium=cpc_paid_search&utm_ad=e&utm_ad_campaign_id=14291004479&adgroup=128837427307&cq_cmp=14291004479&gad_source=1&gclid=CjwKCAjw1920BhA3EiwAJT3lSbv4pkmPQBNWyrW0xBYF0rkFfV7BAGx3EyYooVcBkfq156haooX-LRoC1HEQAvD_BwE)) to create the data cluster we'll be using for the next couple of labs/projects. 
 
 # Cluster Setup
 The steps for creating your cluster are below. 
