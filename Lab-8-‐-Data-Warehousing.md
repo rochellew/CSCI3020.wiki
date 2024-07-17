@@ -335,7 +335,7 @@ GROUP BY
 The previous steps in this lab were to expose you to the different techniques and functions you can use with MOLAP data cubes. For each of the five following questions, paste any **answers**, **SQL code** (you may take screenshots of the code), and screenshots of **results** to a **Word document**. 
 1. What is the difference between the results produced by ```CUBE``` and ```ROLLUP``` in the movie sales analysis examples above?
 2. How does using views simplify the ```CUBE``` and ```ROLLUP``` queries in the context of movie sales analysis?
-3. Write a query using the ```vwSalesByMovieTheater``` view to find the top-grossing movie in each theater. Include the query and a screenshot of its results in your document.
+3. Write a query using the ```vw_SalesByMovieTheater``` view to find the top-grossing movie in each theater. Include the query and a screenshot of its results in your document.
 4. Using the ```CUBE``` function, write a query to analyze total revenue by movie genre and city.
 5. Create a new view that combines the data from vw_SalesByMovieTheater and vw_QuarterlyMovieSales, then use this view with the ```ROLLUP``` function to analyze movie sales trends over time.
 
