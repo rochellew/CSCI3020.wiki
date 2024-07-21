@@ -5,7 +5,7 @@
 
 # Converting MongoDB queries to aggregation pipelines.
 
-For each of the following queries, create an aggregation pipeline that will achieve the same results. 
+For each of the following queries, create an aggregation pipeline that will achieve the same results. Remember, you'll want to run each of these pipelines separately, but will still need the ```use('sample_mflix);``` statement with each one.
 
 > ℹ️ Paste a screenshot of your pipeline code and some of the results (you may not be able to fit them all in one screenshot) for each of the three pipelines into a Word document and **make sure they are numbered and organized**.
 
