@@ -36,6 +36,8 @@ Create an aggregation pipeline based on the following two specifications.
 > ℹ️ Add a screenshot of the pipeline code and the results to your Word document. Make sure they're numbered and organized as well. 
 4. Group movies by ```genre``` and ```count``` how many movies are in each genre.
 5. Calculate the ```average``` IMDB rating for each year between 2000 and 2015.
+6. Find the top 3 directors with the most movies, showing their name and movie count.
+7. Calculate the average IMDB rating and number of movies for each **decade** from 1950 to 2020.
 
 # Converting Relational Data to JSON
 Based on the in-class discussion (see _anime.json_ and _anime.xlsx_ on D2L), convert these tables, currently represented in the relational model, to a **single JSON object**. 
@@ -75,7 +77,7 @@ song_id | album_id | title | duration
 - Click on the ```{ }``` icon to insert raw BSON text.
 - Delete the default value, and paste in the JSON from _music.json_. 
 - Write three queries or aggregation pipelines of your choice on the newly-inserted music data. 
-> ℹ️ Number these 6 through 8 and, again, paste the query/pipeline code as well as a screenshot of some of the results into your Word document.
+> ℹ️ Number these 8 through 10 and, again, paste the query/pipeline code as well as a screenshot of some of the results into your Word document.
 
 # Submission
 There are **two artifact** submissions for this lab.
