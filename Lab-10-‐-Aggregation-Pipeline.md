@@ -40,7 +40,7 @@ Create an aggregation pipeline based on the following two specifications.
 # Converting Relational Data to JSON
 Based on the in-class discussion (see _anime.json_ and _anime.xlsx_ on D2L), convert these tables, currently represented in the relational model, to a **single JSON object**. 
 
-> ⚠️ Save this JSON object to a file called _music.json_. 
+> ℹ️ Save this JSON object to a file called _music.json_. 
 
 artist_id | name | country | formed_year
 -- | -- | -- | --
