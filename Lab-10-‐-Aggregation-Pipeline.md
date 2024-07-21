@@ -38,7 +38,7 @@ Create an aggregation pipeline based on the following two specifications.
 5. Calculate the ```average``` IMDB rating for each year between 2000 and 2015.
 
 # Converting Relational Data to JSON
-Based on the in-class discussion (see _anime.json_ and _anime.xlsx_ on D2L), convert these tables, currently represented in the relational model, to a single JSON object. 
+Based on the in-class discussion (see _anime.json_ and _anime.xlsx_ on D2L), convert these tables, currently represented in the relational model, to a **single JSON object**. 
 
 > ⚠️ Save this JSON object to a file called _music.json_. 
 
