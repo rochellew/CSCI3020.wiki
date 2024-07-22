@@ -68,8 +68,8 @@ song_id | album_id | title | duration
 5 | 3 | Here Comes the Sun | 3:05
 6 | 4 | Lucy in the Sky with Diamonds | 3:28
 7 | 5 | Life Itself | 4:41
-8 | 5 | Youth | 3:51
-9 | 6 | Space Ghost Coast to Coast | 3:58
+8 | 5 | Youth | 3:51 
+9 | 6 | Space Ghost Coast to Coast | 3:58 
 
 # Querying the Music Data
 - In MongoDB Atlas, create a new **database** called _CSCI3020_, and a new **collection** called _music_. 
