@@ -1,5 +1,5 @@
 ## Checklist (that won't work 👎)
-* [*] Create CSV data files
+* [ ] Create CSV data files
 * [ ] Create database / required tables
 * [ ] Create SSIS package
 * [ ] Obtain screenshots of successful processes 
