@@ -3,7 +3,7 @@
 
 - ERD Symbols:
   * Entities: Rectangles
-  * Attributes: Ovals
+  * Attributes: Within the rectangles
   * Relationships: Diamond shapes
   * Cardinality: Crow's foot notation (One-to-Many, Many-to-Many)
   * Weak Entity: Double-lined rectangle
